@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 <img src="assets/icon.svg" width="96" alt="Jiwa logo" />
@@ -146,3 +147,6 @@ Follow us on Instagram: [**@aru_code**](https://www.instagram.com/aru_code/) · 
 <sub>Released under the [MIT License](LICENSE).</sub>
 
 </div>
+=======
+# AI_Voice_Assistance
+>>>>>>> a0861825fa7a4d7a1103c7cbba32773af70c308c
