@@ -140,13 +140,7 @@ See [Testing Jiwa](TESTING.md) for the test data and desktop checks. Build the M
 
 <div align="center">
 
-### Made with ❤️ by **Aryabandhu** & **Yashu Developer**
+### Made with ❤️ by **POLAKA PAVAN** & **Technical Trainer**
 
-Follow us on Instagram: [**@aru_code**](https://www.instagram.com/aru_code/) · [**@yashudeveloper**](https://www.instagram.com/yashudeveloper/)
-
-<sub>Released under the [MIT License](LICENSE).</sub>
-
-</div>
-=======
 # AI_Voice_Assistance
 >>>>>>> a0861825fa7a4d7a1103c7cbba32773af70c308c
